@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>com.sapparen.lab</groupId>
+  <artifactId>runtime-probe</artifactId>
+  <versioning>
+    <release>1.0.0</release>
+    <versions>
+      <version>1.0.0</version>
+    </versions>
+    <lastUpdated>20261213002030</lastUpdated>
+  </versioning>
+</metadata>
