@@ -5,7 +5,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.sapparen.lab</groupId>
   <artifactId>runtime-probe</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <name>Controlled Cloud SQL JDBC runtime probe</name>
   <properties>
     <maven.compiler.release>11</maven.compiler.release>
